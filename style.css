@@ -5,7 +5,7 @@
 }
 
 body {
-  background-color: #222;
+  background-color: #c7c1c1;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -19,7 +19,7 @@ body {
 }
 
 #gameCanvas {
-  background: #3a3a3a;
+  background: #c4c0c0;
   border: 3px solid #000;
   width: 800px;
   height: 600px;
@@ -61,7 +61,7 @@ body {
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
-  background: #ff4444;
+  background: #4447ff;
   border: none;
   color: white;
   padding: 10px 20px;
@@ -71,7 +71,7 @@ body {
   border-radius: 8px;
 }
 body {
-  background: #222;
+  background: #b8a4a49c;
   color: white;
   font-family: "Poppins", sans-serif;
   text-align: center;
@@ -85,8 +85,8 @@ body {
   justify-content: center; /* keeps logo + text centered as a group */
   gap: 12px;
   padding: 10px 0;
-  background: linear-gradient(90deg, #ff9800, #ff5722);
-  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.4);
+  background: linear-gradient(90deg, #1100ff, #224aff);
+  box-shadow: 0 3px 8px rgb(255, 255, 255);
   position: fixed;
   top: 0;
   width: 100%;
@@ -113,7 +113,7 @@ body {
 #gameCanvas {
   display: block;
   margin: 100px auto 0; /* add space for header */
-  background: #333;
-  border: 3px solid #ff9800;
+  background: #0040ff;
+  border: 3px solid #ffffff;
   border-radius: 10px;
 }
