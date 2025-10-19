@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SIXR Cricket vs Zombies</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="gameContainer">
+      <header id="gameHeader">
+        <div id="leftHeader">
+          <img src="assets/logo.png" alt="Game Logo" id="gameLogo" />
+        </div>
+        <h1 id="gameTitle">SIXR Cricket</h1>
+        <div id="rightHeader"></div>
+      </header>
+
+      <canvas id="gameCanvas"></canvas>
+      <div id="ui">
+        <div id="healthBarContainer">
+          <div id="healthBar"></div>
+        </div>
+        <div id="score">Score: 0</div>
+        <button id="restartBtn">Restart</button>
+      </div>
+    </div>
+    <script src="game.js"></script>
+  </body>
+</html>
